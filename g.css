@@ -1,0 +1,110 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Main container */
+.container {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  width: 600px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* Title */
+h1 {
+  font-size: 32px;
+  color: #4a4a4a;
+  margin-bottom: 15px;
+}
+
+/* Image */
+img {
+  width: 150px;
+  margin: 20px 0;
+}
+
+/* Text */
+p {
+  font-size: 16px;
+  margin: 10px 0;
+}
+
+/* Links */
+a {
+  display: inline-block;
+  margin: 15px 0;
+  text-decoration: none;
+  color: white;
+  background: #667eea;
+  padding: 10px 20px;
+  border-radius: 25px;
+  transition: 0.3s;
+}
+
+a:hover {
+  background: #764ba2;
+}
+
+/* Sections */
+h2 {
+  margin-top: 20px;
+  color: #667eea;
+}
+
+/* List */
+ul {
+  list-style: none;
+  margin-top: 10px;
+}
+
+li {
+  margin: 5px 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
